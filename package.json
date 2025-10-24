@@ -1,11 +1,12 @@
 {
-  "name": "L.GridLayer.PDFLayer",
-  "version": "1.0.0",
+  "name": "leafletPDF",
+  "version": "0.0.1",
   "main": "index.js",
+  "types": "index.d.ts",
   "license": "MIT",
   "dependencies": {
-    "leaflet": "^1.1.0",
-    "pdfjs-dist": "^1.8.507"
+    "leaflet": "^1.6.0",
+    "pdfjs-dist": "^5.4.296"
   },
   "devDependencies": {
     "babel-cli": "^6.24.1",
